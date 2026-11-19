@@ -1,4 +1,4 @@
-/* 1. Reset Global */
+/* 1. Reset Global (avec * et non -) */
 * {
     margin: 0;
     padding: 0;
@@ -9,7 +9,7 @@ body {
     font-family: 'Inter', sans-serif;
 }
 
-/* 2. Style Unique du Header */
+/* 2. Style du Header */
 .main-header {
     background-color: #fff;
     border-bottom: 1px solid #eee;
@@ -19,28 +19,28 @@ body {
     width: 100%;
 }
 
-/* AJOUT : Cette classe permet de centrer le contenu du header 
-   en s'alignant sur le reste de ton site */
 .header-container {
-    max-width: 1100px;    /* Même largeur que ton fichier principal */
-    margin: 0 auto;       /* Centre le bloc */
-    padding: 20px 20px;   /* Padding interne pour éviter que ça colle aux bords sur petit écran */
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 20px;
     display: flex;
     justify-content: space-between;
     align-items: center;
+    gap: 15px;
 }
 
 .logo {
-    height: 5vh;
+    font-weight: 700;
     color: #111;
 }
 
 .nav-links {
     display: flex;
-    list-style: none;
-    gap: 30px;
+    gap: 24px;
     align-items: center;
+    list-style: none;
 }
+
 
 .nav-links a {
     text-decoration: none;
@@ -51,53 +51,30 @@ body {
     letter-spacing: 1px;
 }
 
-.nav-links a.active, 
+.nav-links a.active,
 .nav-links a:hover {
     color: #111;
 }
 
-.krug {
-    /* height: 60px; */
-    position: relative;
-    display: inline-block;
-    
-}
-
-.krug::after {
-    content: "";
-    position: absolute;
-    left: 50%;
-    /* bottom: -15px; Légèrement ajusté pour descendre sous le texte */
-    transform: translate(-50%, -41%);
-
-    /* width: 100px;
-    height: 100px; */
-    
-    /* On retire la couleur rouge de test et on gère l'image */
-    background-image: url('../../public/assets/krug.png'); /* ⚠️ Ajuste ce chemin selon l'arborescence de ton CSS */
-    background-size: contain;
-    background-position: center;
-    background-repeat: no-repeat;
-    
-    transition: width 0.3s ease, height 0.3s ease;
-    opacity: 0; /* On le cache au départ */
-}
-
-/* Au survol ou si actif */
-.krug:hover::after,
-.krug.active::after {
-    width: 120px;
-    height: 120px;
-    opacity: 1; /* On le rend visible */
-}
-
-/* 3. Responsive Unique */
+/* 3. Responsive Mobile */
 @media (max-width: 768px) {
     .header-container {
-        padding: 15px 20px; /* Ajustement du padding sur mobile */
+        padding: 15px;
+        flex-wrap: wrap; /* Permet au menu de passer dessous proprement */
+        justify-content: center;
     }
-    
-    .nav-links { 
-        display: none;
+
+    .nav-links {
+        order: 3; /* Place les liens sous le logo et le panier */
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px;
+        padding-top: 10px;
+        border-top: 1px solid #f0f0f0;
+    }
+
+    .nav-links .separator {
+        display: none; /* Allège l'affichage sur petit écran */
     }
 }

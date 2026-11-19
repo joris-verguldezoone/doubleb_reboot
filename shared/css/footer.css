@@ -15,10 +15,13 @@
   color: #000000;
   background-color: #ffffff;
   border: 2px solid #000000; /* Reproduit la bordure bleue de capture */
-  max-width: 80vw;
+  /* max-width: 80vw; */
   margin: 0 auto;
   box-sizing: border-box;
-    margin-bottom: 10px;
+    
+  margin-bottom: 10px;
+  border-left: none;
+  border-right: none;
 
 }
 
@@ -126,6 +129,17 @@
   margin-top: 10px;
   border-top: 1px solid #000000;
   padding-top: 15px;
+}
+
+/**
+Mettre en font globale
+*/
+.back-to-top{ 
+    color: #999;
+    font-weight: 600;
+    font-size: 14px;
+    transition: color 0.3s;
+    letter-spacing: 1px;
 }
 
 /* Responsive pour les tablettes et mobiles */

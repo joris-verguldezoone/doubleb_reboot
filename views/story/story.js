@@ -1,6 +1,5 @@
 document.addEventListener('DOMContentLoaded', () => {
     
-    // Animation d'apparition au scroll
     const observerOptions = {
         threshold: 0.1
     };
@@ -15,7 +14,6 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }, observerOptions);
 
-    // On cible les éléments à animer
     const animateElements = document.querySelectorAll('.value-card, .text-block, .image-block');
     
     animateElements.forEach(el => {
@@ -24,7 +22,4 @@ document.addEventListener('DOMContentLoaded', () => {
         el.style.transition = "all 0.8s ease-out";
         observer.observe(el);
     });
-
-    // Petit message console pour le fun
-    console.log("Mode 'Story' activé. Prêt pour la collection.");
 });

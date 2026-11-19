@@ -1,25 +1,40 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>  </title>
+    <title>Mon site</title>
+    <!-- Pense à charger Font Awesome si ce n'est pas déjà fait -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
 </head>
- <header class="main-header">
-        <div class="logo-placeholder"></div>
-        <nav class="nav-links">
-            <a href="#">COLLECTIONS</a>
-            <span class="separator">|</span>
-            <a href="../story/story.html" class="inactive">HOME</a>
-            <a href="../story/story.html" class="inactive">STORY</a>
-            <a href="../portfolio/portfolio.html" class="inactive">PORTFOLIO</a>
-            <span class="separator">|</span>
-            <a href="#" class="active">CONTACT</a>
-        </nav>
-        <div class="cart-icon">
-            <i class="fa-solid fa-cart-shopping"></i>
+<body>
+    <header class="main-header">
+        <div class="header-container">
+        <a href="../../index.html" style="display: flex;">
+            <img srcset="../../public/assets/logo-400w.webp 400w,
+                         ../../public/assets/logo-800w.webp 800w,
+                         ../../public/assets/logo-1200w.webp 1200w,
+                         ../../public/assets/logo-1920w.webp 1920w"
+                 sizes="(max-width: 600px) 200px, 400px"
+                 src="../../public/assets/logo-800w.webp" 
+                 class="logo" alt="Logo Fabbene"
+                 style="max-width: 150px; height: auto; object-fit: contain;" />
+        </a>
+            <nav class="nav-links">
+                <a href="#">COLLECTIONS</a>
+                <span class="separator">|</span>
+                <a href="../story/story.html" class="inactive">HOME</a>
+                <a href="../story/story.html" class="inactive">STORY</a>
+                <a href="../portfolio/portfolio.html" class="inactive">PORTFOLIO</a>
+                <span class="separator">|</span>
+                <a href="#" class="active">CONTACT</a>
+            </nav>
+
+            <div class="cart-icon">
+                <i class="fa-solid fa-cart-shopping"></i>
+            </div>
         </div>
     </header>
-<body>
-    
-
+</body>
+</html>

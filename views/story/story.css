@@ -134,8 +134,22 @@ body {
     color: white;
 }
 
+@media (max-width: 1201) {
+
+    .hero{
+        background: url('../../public/assets/story-bg-1200w.webp') center top/cover;
+    }
+
+    .grid-2, .values-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
 /* Responsive */
 @media (max-width: 768px) {
+    .hero{
+        background: url('../../public/assets/story-bg-400w.webp') center top/cover;
+    }
     .grid-2, .values-grid {
         grid-template-columns: 1fr;
     }
