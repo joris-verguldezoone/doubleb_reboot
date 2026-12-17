@@ -59,7 +59,6 @@
     <section class="home-gallery">
         <div style="width:10vw; height:8vh;" id="webgl-container"></div>
         <div class="gallery-left absolute">
-            <!-- Image Hero LCP : fetchpriority="high", pas de lazy loading, dimensions exactes -->
             <img srcset="../../public/assets/home-01-400w.webp 400w,
                          ../../public/assets/home-01-800w.webp 800w,
                          ../../public/assets/home-01-1200w.webp 1200w,
@@ -69,10 +68,10 @@
                  width="1200" height="1765"
                  fetchpriority="high"
                  alt="Fabbene Style 1">
+            <p class="absolute-text">Votre veste.<br>Votre histoire.<br>Vos règles.</p>
         </div>
 
         <div class="gallery-right">
-            <!-- Reste des images : lazy loading conservé + ajout des dimensions explicites pour bloquer le CLS -->
             <div class="gallery-item">
                 <img srcset="../../public/assets/Fabi-11-400w.webp 400w,
                              ../../public/assets/Fabi-11-800w.webp 800w,
@@ -132,17 +131,31 @@
         </div>
     </section>
     
+    <!-- Duo Veste Bleue + Veste Noire juste au-dessus de Précommande -->
     <section class="hero-section">
-        <img srcset="../../public/assets/Fabi-15-400w.webp 400w,
-                     ../../public/assets/Fabi-15-800w.webp 800w,
-                     ../../public/assets/Fabi-15-1200w.webp 1200w,
-                     ../../public/assets/Fabi-15-1920w.webp 1920w"
-             sizes="100vw"
-             src="../../public/assets/Fabi-15-1920w.webp" 
-             width="1920" height="1280"
-             alt="Dos de la veste bleue Fabbene avec attaches" 
-             class="hero-image"
-             loading="lazy" decoding="async">
+        <div class="hero-duo">
+            <img srcset="../../public/assets/Fabi-15-400w.webp 400w,
+                         ../../public/assets/Fabi-15-800w.webp 800w,
+                         ../../public/assets/Fabi-15-1200w.webp 1200w,
+                         ../../public/assets/Fabi-15-1920w.webp 1920w"
+                 sizes="(max-width: 768px) 100vw, 50vw"
+                 src="../../public/assets/Fabi-15-1200w.webp" 
+                 width="1920" height="1280"
+                 alt="Dos de la veste bleue Fabbene avec attaches" 
+                 class="hero-image"
+                 loading="lazy" decoding="async">
+
+            <!-- Remplacer par le fichier récupéré sur le Drive -->
+            <img srcset="../../public/assets/veste-noire-400w.webp 400w,
+                         ../../public/assets/veste-noire-800w.webp 800w,
+                         ../../public/assets/veste-noire-1200w.webp 1200w"
+                 sizes="(max-width: 768px) 100vw, 50vw"
+                 src="../../public/assets/veste-noire-1200w.webp" 
+                 width="1920" height="1280"
+                 alt="Veste noire Fabbene avec attaches" 
+                 class="hero-image"
+                 loading="lazy" decoding="async">
+        </div>
         <div class="preorder-bar">PRÉCOMMANDE</div>
     </section>
 
@@ -157,29 +170,6 @@
             <p class="tech-text highlight">
                 Le modèle est déclinable en deux couleurs. En Bleu et en Noir.
             </p>
-        </section>
-
-        <section class="values-section content-container">
-            <div class="value-block">
-                <h3>Mission :</h3>
-                <p>
-                    Dans un marché de la mode saturé de choix, où tout change constamment en suivant les tendances, déformer la BBeauté traditionnelle permet la création de styles uniques, permettant à chacun d'exprimer sa propre originalité.
-                </p>
-                <p>
-                    L’amBBition de Fa Bene est d’offrir un moyen d’expression infini et duraBBle via des vestes personnalisables à l’aide d’attaches. En d’autres termes, chaque pièces créée sera donc unique et à l’image de la personne qui la porte.
-                </p>
-            </div>
-
-            <blockquote class="quote-block">
-                ”C’est parce que j’ai considéré le vêtement comme mon seul et unique refuge et moyen d’expression que je veux en fournir à tous ceux qui n’en ont pas.”
-            </blockquote>
-
-            <div class="value-block">
-                <h3>Valeurs :</h3>
-                <p>
-                    En encourageant la liberté de style de chacun ce projet valorise la créativité, l’authenticité et l’intégrité de chaque être humain.
-                </p>
-            </div>
         </section>
     </section>
 
@@ -197,8 +187,7 @@
         </div>
         <a href="#" class="instagram-link">Instagram</a>
     </section>
-</main>
-
+</main> 
     <div><a class="back-to-top" href="#">Back To Top</a></div>
 
     <footer class="fb-footer">
