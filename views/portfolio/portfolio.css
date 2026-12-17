@@ -131,6 +131,11 @@ body {
     background-image: url('../../public/assets/fond-site-blanc-1200w.webp');
 }
 
+.merch-div {
+    padding-right: 5vw;
+    padding-left: 5vw;
+}
+
 .hero-image {
     width: 100%;
     height: auto;
@@ -252,6 +257,8 @@ body {
     width: 100%;
 }
 
+
+
 @media (min-width: 768px) {
     .home-gallery {
         flex-direction: row;
@@ -311,3 +318,4 @@ body {
         padding: 10px 30px;
     }
 }
+

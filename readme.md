@@ -96,3 +96,23 @@ mettre sur la photo de gauche en absolute de portfolio
 
 Tagline a mettre sur la photo aligné a gauche 
 Votre veste. Votre histoire. Vos règles.
+
+
+
+---
+
+
+- La page portfolio devient l'index
+- La page about (précédent index) change de design et adopte le design de la page figma : ___ avec exemple de code ./test.html, mettre le fond blanc avec les coloris et partage de conversation gemini par mail joris.verguldezoone@laplateforme.io
+- img quatre point / sur discord , a mettre dans portfolio en dessous du bandeau de précommande
+- tagline a mettre sur la photo : ../../public/assets/home-01-400w.webp, juste au dessus du bonnet noir 
+- Voir pour police de <p> a uniformiser, ne pas prendre le style par défauts
+- Le text de story: 
+  - voici les titres:
+Fabbene est né d'une conviction personnelle et d'un constat : nous ne sommes pas tous égaux face à la liberté d'exprimer qui nous sommes.// toggle
+Mission: 
+"Ne pas p
+orter un style, mais révéler le sien." // toggle
+Vision: "Donner à chacun la liberté d'être soi mêmme, sans avoir à être quelqu'un d'autre." //toggle
+Valeurs: //toggle
+Voir avec gemini pour un design qui laisse place au texte et a l'image déjà présente 
