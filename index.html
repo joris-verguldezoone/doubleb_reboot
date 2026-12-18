@@ -10,6 +10,7 @@
     <link rel="stylesheet" href="./views/portfolio/portfolio.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://api.fontshare.com/v2/css?f[]=clash-display@500,600,700&f[]=satoshi@400,500,700&display=swap" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Playfair+Display:ital@1&display=swap" rel="stylesheet">
     <script src="https://kit.fontawesome.com/your-kit-id.js" crossorigin="anonymous"></script>
     <script type="importmap">
@@ -130,30 +131,21 @@
         </div>
     </section>
     
-    <!-- Duo Veste Bleue + Veste Noire juste au-dessus de Précommande : TODO -->
+    <!-- Duo Veste Bleue + Veste Noire juste au-dessus de Précommande -->
     <section class="hero-section">
         <div class="hero-duo">
             <img srcset="../../public/assets/Fabi-15-400w.webp 400w,
                          ../../public/assets/Fabi-15-800w.webp 800w,
                          ../../public/assets/Fabi-15-1200w.webp 1200w,
                          ../../public/assets/Fabi-15-1920w.webp 1920w"
-                 sizes="(max-width: 768px) 100vw, 50vw"
+                 sizes="100vw"
                  src="../../public/assets/Fabi-15-1200w.webp" 
                  width="1920" height="1280"
                  alt="Dos de la veste bleue Fabbene avec attaches" 
                  class="hero-image"
                  loading="lazy" decoding="async">
 
-            <!-- Remplacer par le fichier récupéré sur le Drive, adapter le responsiv -->
         </div>
-        <!-- TODO -->
-        <img
-             sizes="(max-width: 768px) 100vw, 50vw"
-             src="./public/assets/veste1_black.jpg" 
-             width="1920" height="1280"
-             alt="Veste noire Fabbene avec attaches" 
-             class="hero-image"
-             loading="lazy" decoding="async">
         <div class="preorder-bar">PRÉCOMMANDE</div>
         <div class="merch-div">
             <img src="./public/assets/Quatre_points_a_toi_de_jouer_.png" alt="">
@@ -173,7 +165,13 @@
             </p>
         </section>
     </section>
-
+    <div class="veste-noir-div">
+        <img
+        src="./public/assets/veste1_black.jpg" 
+        alt="Veste noire Fabbene avec attaches" 
+        class="veste-noir"
+        loading="lazy" decoding="async">
+    </div>
     <section class="schema-section content-container">
         <div class="preorder-bar">PRÉCOMMANDE</div>
     </section>

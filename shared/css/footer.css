@@ -10,7 +10,7 @@
 
 /* Styles généraux du Footer */
 .fb-footer {
-  font-family: Arial, sans-serif;
+  font-family: 'Satoshi', sans-serif;
   font-size: 14px;
   color: #000000;
   background-color: #ffffff;
@@ -78,6 +78,7 @@
   padding: 10px;
   background-color: #ffffff;
   border: 1px solid #000000;
+  font-family: inherit;
   font-weight: bold;
   letter-spacing: 2px;
   cursor: pointer;
@@ -135,6 +136,7 @@
 Mettre en font globale
 */
 .back-to-top{ 
+    font-family: 'Satoshi', sans-serif;
     color: #999;
     font-weight: 600;
     font-size: 14px;

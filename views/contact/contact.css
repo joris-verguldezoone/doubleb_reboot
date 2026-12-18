@@ -3,7 +3,7 @@
     --pink-bg: #F8C8DC;
     --dark-green: #122E2E;
     --text-gray: #666;
-    --font-main: 'Inter', sans-serif;
+    --font-main: 'Satoshi', sans-serif;
 }
 
 * {
@@ -12,10 +12,20 @@
     box-sizing: border-box;
 }
 
-body {
+h1, h2, h3, .titre-carte {
+    font-family: 'Clash Display', sans-serif;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+}
+
+body, p {
     font-family: var(--font-main);
+    font-weight: 400;
+    line-height: 1.5;
+}
+
+body {
     color: #000;
-    line-height: 1.6;
 }
 /* Section Contact */
 .contact-section {

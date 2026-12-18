@@ -4,8 +4,8 @@
     --text-dark: #111;
     --text-gray: #444;
     --border-color: #ddd;
-    --font-sans: 'Montserrat', sans-serif;
-    --font-inter: 'Inter', sans-serif;
+    --font-sans: 'Satoshi', sans-serif;
+    --font-inter: 'Satoshi', sans-serif;
 }
 
 * {
@@ -14,11 +14,21 @@
     box-sizing: border-box;
 }
 
-body {
+h1, h2, h3, .titre-carte {
+    font-family: 'Clash Display', sans-serif;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+}
+
+body, p {
     font-family: var(--font-inter);
+    font-weight: 400;
+    line-height: 1.5;
+}
+
+body {
     background-color: #f9f9f9;
     color: var(--text-dark);
-    line-height: 1.5;
 }
 
 /* Header Admin */
